@@ -1,7 +1,7 @@
 # TikTok Clone - Kế Hoạch Phát Triển Chi Tiết
 
 ## Tổng Quan | Overview
-Dự án clone TikTok với đầy đủ tính năng từ cơ bản đến nâng cao, bao gồm giao diện video scroll ngang, tương tác người dùng, hệ thống like/comment, và nhiều tính năng social khác.
+Dự án clone TikTok với đầy đủ tính năng từ cơ bản đến nâng cao, bao gồm giao diện video scroll dọc, tương tác người dùng, hệ thống like/comment, và nhiều tính năng social khác.
 
 ---
 

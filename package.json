@@ -1,0 +1,20 @@
+{
+  "name": "tiktok-clone-monorepo",
+  "version": "0.1.0",
+  "private": true,
+  "packageManager": "pnpm@12.30.1",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "dev:web": "pnpm --filter @tiktok/web dev",
+    "dev:mobile": "pnpm --filter @tiktok/mobile start",
+    "build:shared": "pnpm --filter @tiktok/shared build",
+    "build:web": "pnpm --filter @tiktok/web build",
+    "export:mobile": "pnpm --filter @tiktok/mobile export:web",
+    "typecheck": "pnpm -r typecheck"
+  },
+  "devDependencies": {
+    "typescript": "~5.9.3"
+  }
+}
