@@ -16,6 +16,8 @@ build/
 android/
 ios/
 web-build/
+expo-env.d.ts
+apps/web/next-env.d.ts
 
 # Environment & secrets
 .env
